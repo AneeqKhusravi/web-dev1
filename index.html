@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daria | UX/UI Designer Portfolio</title>
+    <meta name="description" content="Portfolio of Daria, UX/UI Designer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top decorative border -->
+    <div class="top-bar">
+        <div class="top-bar-circle">D1</div>
+        <div class="top-bar-line"></div>
+        <div class="top-bar-text">MAD-FLEX</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">DARIA INOZEMCEVA</a>
+            
+            <a href="#" class="download-cv desktop-only">Download CV <span class="arrow-down">↓</span></a>
+
+            <!-- Checkbox Hack for Mobile Menu -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#about">Main</a></li>
+                <li><a href="#works">Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="mobile-only"><a href="#" class="download-cv">Download CV ↓</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="about">
+        <div class="hero-titles">
+            <h1><span class="small-text">UX/UI</span> DESIGNER</h1>
+            <h1 class="outline-text hero-portfolio">PORTFOLIO</h1>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Daria Profile" class="hero-img">
+                <div class="circle-accent"></div>
+            </div>
+            <div class="hero-text">
+                <p>Hi, my name is Daria and I am a UX/UI designer. My main goal is to create and develop a quality product that will bring profit to the company. Meanwhile, it will help me improve my skills.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Marquee -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span>MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ </span>
+            <span>MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ MY WORKS ✕ </span>
+        </div>
+    </div>
+
+    <!-- Works Section -->
+    <section class="works" id="works">
+        <div class="works-grid">
+            <!-- Project 1 -->
+            <article class="project-card top-left">
+                <div class="project-header">
+                    <h2>INGENUE</h2>
+                    <div class="tags">
+                        <span>Web Design</span>
+                        <span>E-commerce</span>
+                    </div>
+                </div>
+                <p class="project-desc">Concept web store interface for clothing brand</p>
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ingenue Project">
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card top-right">
+                <div class="project-header">
+                    <h2>SONY</h2>
+                    <div class="tags">
+                        <span>Web Design</span>
+                        <span>Redesign</span>
+                    </div>
+                </div>
+                <p class="project-desc">Corporate website redesign</p>
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sony Project">
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card bottom-left">
+                <div class="project-header">
+                    <h2>THE IRISH TIMES</h2>
+                    <div class="tags">
+                        <span>Web Design</span>
+                        <span>News Portal</span>
+                    </div>
+                </div>
+                <p class="project-desc">News portal redesign</p>
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Irish Times">
+                </div>
+            </article>
+
+            <!-- Project 4 (Empire) -->
+            <article class="project-card bottom-right">
+                <div class="project-header">
+                    <h2>EMPIRE</h2>
+                    <div class="tags">
+                        <span>Web Design</span>
+                        <span>Real Estate</span>
+                    </div>
+                </div>
+                <p class="project-desc">Residential complex website</p>
+                <div class="project-image empire-img-wrapper">
+                    <div class="empire-vertical-text">EMPIRE</div>
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Empire" class="empire-img">
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Stages Accordion -->
+    <section class="stages-section">
+        <h2 class="stages-title">
+            STAGES OF WEBSITE<br>
+            <span class="outline-text">DEVELOPMENT</span>
+        </h2>
+        
+        <div class="accordion">
+            <div class="accordion-item" tabindex="0">
+                <div class="accordion-head">
+                    <div class="head-left">
+                        <span class="stage-num">01 /</span>
+                        <h3>BRIEFING</h3>
+                    </div>
+                    <span class="toggle-icon">＋</span>
+                </div>
+                <div class="accordion-content">
+                    <p>At this stage there is an acquaintance with the customer and his project. We discuss what tasks need to be solved. Next, we estimate the workload. Thus, the available information is analyzed.</p>
+                </div>
+            </div>
+            <div class="accordion-item" tabindex="0">
+                <div class="accordion-head">
+                    <div class="head-left">
+                        <span class="stage-num">02 /</span>
+                        <h3>ANALYTICS</h3>
+                    </div>
+                    <span class="toggle-icon">＋</span>
+                </div>
+                <div class="accordion-content">
+                    <p>Market research, target audience analysis, and competitive analysis to form the basis of the project.</p>
+                </div>
+            </div>
+            <div class="accordion-item" tabindex="0">
+                <div class="accordion-head">
+                    <div class="head-left">
+                        <span class="stage-num">03 /</span>
+                        <h3>PROTOTYPING</h3>
+                    </div>
+                    <span class="toggle-icon">＋</span>
+                </div>
+                <div class="accordion-content">
+                    <p>Creating wireframes and site structure mapping to ensure a logical user experience.</p>
+                </div>
+            </div>
+            <div class="accordion-item" tabindex="0">
+                <div class="accordion-head">
+                    <div class="head-left">
+                        <span class="stage-num">04 /</span>
+                        <h3>DESIGN</h3>
+                    </div>
+                    <span class="toggle-icon">＋</span>
+                </div>
+                <div class="accordion-content">
+                    <p>Developing the visual style, UI kits, and applying brand guidelines to the interfaces.</p>
+                </div>
+            </div>
+            <div class="accordion-item" tabindex="0">
+                <div class="accordion-head">
+                    <div class="head-left">
+                        <span class="stage-num">05 /</span>
+                        <h3>ADAPTIVE</h3>
+                    </div>
+                    <span class="toggle-icon">＋</span>
+                </div>
+                <div class="accordion-content">
+                    <p>Ensuring the design looks great and works properly on mobile devices, tablets, and desktops.</p>
+                </div>
+            </div>
+            <div class="accordion-item" tabindex="0">
+                <div class="accordion-head">
+                    <div class="head-left">
+                        <span class="stage-num">06 /</span>
+                        <h3>THE FINAL</h3>
+                    </div>
+                    <span class="toggle-icon">＋</span>
+                </div>
+                <div class="accordion-content">
+                    <p>Hand-off to developers, final revisions, and post-launch support preparation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Circular Badge -->
+    <div class="circle-badge-container">
+        <div class="circle-badge">
+            <svg viewBox="0 0 100 100" width="100%" height="100%">
+                <defs>
+                    <path id="circlePath" d="M 50, 50 m -40, 0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" />
+                </defs>
+                <text>
+                    <textPath href="#circlePath" startOffset="0%">
+                        CHECK OUT MY WORK • CHECK OUT MY WORK • 
+                    </textPath>
+                </text>
+            </svg>
+        </div>
+    </div>
+
+    <!-- How Can I Help -->
+    <section class="help-section">
+        <h2 class="help-title">
+            HOW <span class="outline-text">CAN</span> I HELP?
+        </h2>
+        
+        <div class="help-grid">
+            <div class="help-text-boxes">
+                <div class="help-text">
+                    <p>I am a multidisciplinary designer specializing in creative leadership, UI / UX design, product strategy and data-driven initiatives. I am open for new concepts and ideas to solve business tasks. A user-centric mindset is a must.</p>
+                </div>
+                <div class="help-text">
+                    <p>I believe thoughtful design is more than a visually stunning arrangement on pixels. I use human-centered, engaging user interface and solving challenging business goals is at the heart of all my work. I am ready for permanent cooperation.</p>
+                </div>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skills-col">
+                    <h4>SKILLS</h4>
+                    <ul>
+                        <li>Figma</li>
+                        <li>Adobe Photoshop</li>
+                        <li>Adobe Illustrator</li>
+                        <li>Adobe XD</li>
+                        <li>InVision</li>
+                        <li>Prototyping</li>
+                        <li>Tilda</li>
+                    </ul>
+                </div>
+                <div class="skills-col">
+                    <h4>PROGRAMS</h4>
+                    <ul>
+                        <li>Web Design</li>
+                        <li>UI / UX</li>
+                        <li>Development of complex interfaces</li>
+                        <li>E-commerce sites</li>
+                        <li>Multi-page sites</li>
+                        <li>Landing pages</li>
+                        <li>Mobile app</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2 class="footer-title">
+            CONTACT<br>
+            <span class="outline-text">ME</span>
+        </h2>
+        
+        <div class="footer-bottom">
+            <div class="footer-col">
+                <h4>SOCIALS</h4>
+                <ul>
+                    <li><a href="#">Behance</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-info">
+                <h4>CONTACTS</h4>
+                <ul>
+                    <li><a href="tel:+380024434234">+30408 26395</a></li>
+                    <li><a href="mailto:sonya.13benga@gmail.com">sonya.13benga@gmail.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                <p>Designed by Daria © 2024</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
